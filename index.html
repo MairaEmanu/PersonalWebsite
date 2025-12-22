@@ -1,14 +1,80 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Maira's Portfolio Website</title>
         <meta name="description" content="This is Maira Emanuel's portfolio website.">
+        <meta name="author" content="Maira Emanuel">
+        <link rel="stylesheet" href="css/style.css">
     </head>
     <body>
-        <h1>Maira Emanuel</h1>
-        <h2>Medical Informatics Master Student</h2>
-        <p>Eager to learn. I built this website to demonstrate my projects and growing skills. Feel free to take a look or contact me!</p>
+        <nav class="side-nav" >
+            <ul class="nav flex-column">
+                <li class="nav-item">
+                    <a class="nav-link" href="#about" class="active">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#education">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contactme">Contact Me</a>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <section id="home" class="hero-section">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1 class="hero-title">
+                                <span id="typing-greeting"></span>
+                                <span class="cursor"></span>
+            
+                            </h1>
+
+                        </div>
+                    
+                        
+                        
+    
+                        <p class="hero-role">
+                            Medical Informatics · QA · Automation
+                        </p>
+                    </header>
+                
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        <span class="status-text">
+                            CURRENT FOCUS: Boot.dev 
+                        </span>
+                    </div>
+                    <p class="hero-description">
+                        I am building a bridge between healthcare and software quality.
+                        This site showcases my projects, experiments, and growth as I
+                        continue leveling up my technical skills.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">
+                            Contact Me
+                        </a>
+                        <a href="#" class="btn btn-outline-light">
+                            View Resume
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section id="education"></section>
+            <section id="projects"></section>
+            <section id="contact"></section>
+            
+        </main>
+    
+            
+        <script src="js/main.js"></script>
     </body>
 </html>

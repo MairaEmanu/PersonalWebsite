@@ -1,0 +1,176 @@
+
+
+   :root {
+    /* Backgrounds */
+    --bg-main: #0B0F1A;
+    --bg-surface: #11162A;
+
+    /* Text */
+    --text-primary: #E6E9F0;
+    --text-secondary: #C9CEDA;
+    --text-muted: #8B93A7;
+    --text-greeting: #CCA6DDff;
+
+    /* Accents */
+    --accent-primary: #2F7CFF;
+    --accent-secondary: #5A3E8C;
+    --accent-glow: #6CCBFF;
+
+    /* Layout */
+    --sidebar-width: 160px;
+}
+
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+}
+
+.hero-greeting {
+    font-size: 2.2rem ;
+    font-weight: 600;
+    color: var(--text-greeting);
+    margin: 0;
+}
+
+
+
+.side-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: var(--sidebar-width);
+    height: 100vh;
+    padding: 2rem 1rem;
+    background-color: var(--bg-main);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.side-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.side-nav .nav-link {
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.side-nav .nav-link:hover {
+    color: var(--text-primary);
+}
+
+.side-nav .nav-link.active {
+    color: var(--accent-primary);
+}
+
+
+
+.main-content {
+    margin-left: var(--sidebar-width);
+    padding: 4rem 3rem;
+}
+
+
+
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-header {
+    margin-bottom: 1.5rem;
+}
+
+.hero-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.hero-role {
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+    font-size: 1.1rem;
+}
+
+/* =========================
+   Status badge
+   ========================= */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1.5rem 0;
+    padding: 0.4rem 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.hero-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--accent-primary);
+    border-radius: 50%;
+}
+
+
+.hero-description {
+    max-width: 600px;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+
+.btn-primary {
+    background-color: var(--accent-primary);
+    border-color: var(--accent-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-glow);
+    border-color: var(--accent-glow);
+}
+
+.btn-outline-light {
+    color: var(--text-primary);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+
+section {
+    padding: 4rem 0;
+}
